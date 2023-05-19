@@ -8,3 +8,14 @@ Mosfet for low side switching - Nexperia PSMN1R0-40YLD N-channel 40 V, 1.1 mΩ, 
 Current shunt resistor: 0.001 Ohm (R12, R001) for measuring pack current consumption
 
 Two thermistors to monitor pack temperature  (RT1, RT2)
+
+Pinout for the main programing header P13:
+
+RESET
+PA31 SWDIO
+PA30 SWCLK
+PA00
+PA11
+PA10
+GND
+Vdd (SQUARE PIN)
