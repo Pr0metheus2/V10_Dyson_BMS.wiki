@@ -7,6 +7,6 @@ I've created a Wiki page for it for several things:
 Somewhere for me to document progress
 Somewhere for anyone else to help collaborate
 
-Why this project exists
+[[Why this project exists]]
 
-Hardware info
+[[Hardware info]]
