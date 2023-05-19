@@ -1,4 +1,4 @@
-Snoop the I2c traffic between the MCU and the BMS IC during various states:
+# Snoop the I2c traffic between the MCU and the BMS IC during various states:
  * Charger connected
  * Start charging
  * Stop charging
@@ -7,4 +7,5 @@ Snoop the I2c traffic between the MCU and the BMS IC during various states:
 
 This should allow us to get the info we need to program the controller correctly, and use the same settings the original FW does, in particular regarding cell voltages, cutoffs, etc.
 
-
+# Work out protocol and snoop the data (which it seems to be!) between the vacuum cleaner and the pack, to ensure we can impersonate the pack correctly.
+ 
