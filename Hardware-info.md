@@ -5,6 +5,8 @@ Battery Management IC:  Texas Instruments BQ7693 U03 [Datasheet](https://www.ti.
 
 Mosfet for low side switching - Nexperia PSMN1R0-40YLD N-channel 40 V, 1.1 mΩ, 280 A logic level MOSFET [Datasheet](https://assets.nexperia.com/documents/data-sheet/PSMN1R0-40YLD.pdf)
 
+MV393I voltage comparator [Datasheet](https://pdf1.alldatasheet.com/datasheet-pdf/view/177043/TI/MV393I.html)
+
 Current shunt resistor: 0.001 Ohm (R12, R001) for measuring pack current consumption
 
 Two thermistors to monitor pack temperature  (RT1, RT2)
