@@ -9,5 +9,4 @@ Thie combination of the above two issues means that unbalanced packs or those wi
 
 This is *not fair*, and I intend to address it.
 
-My aim is to provide a free, open source firmware, which supports the same features the original BMS does, but will allow you to replace cells and rebuild packs. It's also possible to provide a few additional features, like more helpful error codes.
-
+My aim is to provide a free, open source firmware, which supports the same features the original BMS does, but will allow you to replace cells and rebuild packs. It's also possible to provide a few additional features, like more helpful error codes. My inspiration here is the excellent firmware for earlier packs based on PIC microcontrollers [Tinfever's V6/7 BMS FW](https://github.com/tinfever/FU-Dyson-BMS)
