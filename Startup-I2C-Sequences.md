@@ -19,3 +19,5 @@ Annoated series of I2C traffic on battery 'startup' - ie on resetting the MCU.
 `Write CELLBAL1 (0x01) - 0x00` Cell balancing DISABLED
 
 `Write CELLBAL1 (0x02) - 0x00` Cell balancing DISABLED
+
+`Write CC_CFG (0xOB) - 0x19` Magic value as per datasheet....
