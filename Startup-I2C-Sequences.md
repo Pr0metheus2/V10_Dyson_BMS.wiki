@@ -27,3 +27,7 @@ Annoated series of I2C traffic on battery 'startup' - ie on resetting the MCU.
 `Write SYS_CTRL1 (0x04) - 0x18` ADC_EN Enable voltage and temperature ADC readings (also enables OV protection) + TEMP_SEL (Bit 3): TSx_HI and TSx_LO temperature source - =  Store thermistor reading in TSx_HI and TSx_LO (all thermistor ports)
 
 `Write SYS_CTRL2 (0x05) – 0x40` CC_EN (Bit 6): Coulomb counter continuous operation enable - **repeat from above?**
+
+`Read register SYS_STAT (0x00) - 0x80` - CC_READY - fresh coulomb counter reading available
+
+`Write SYS_STAT (0x00) - 0x80` (will clear any error bits in register)
