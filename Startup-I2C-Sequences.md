@@ -21,3 +21,7 @@ Annoated series of I2C traffic on battery 'startup' - ie on resetting the MCU.
 `Write CELLBAL1 (0x02) - 0x00` Cell balancing DISABLED
 
 `Write CC_CFG (0xOB) - 0x19` Magic value as per datasheet....
+
+`Write SYS_CTRL2 (0x05) – 0x40` CC_EN (Bit 6): Coulomb counter continuous operation enable
+
+`Write SYS_CTRL1 (0x04) - 0x18` ADC_EN Enable voltage and temperature ADC readings (also enables OV protection) + TEMP_SEL (Bit 3): TSx_HI and TSx_LO temperature source - =  Store thermistor reading in TSx_HI and TSx_LO (all thermistor ports)
