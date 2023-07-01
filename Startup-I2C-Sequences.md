@@ -34,7 +34,20 @@ Annotated series of I2C traffic on battery 'startup' - ie on resetting the MCU.
 
 `Read CC_HI (0x32) - 0xFF, CC_LO (0x33) - 0xB1, UNKNOWN (0x34) - 0xFF`  CC - Always returned as an atomic value if both high and low registers are read in the same transaction (using address auto-increment).
 
+
+<This part seems to be repeated every few secs>
+
+
 Read VC1_HI (0x0C) + 39 bytes onwards - Cell voltages.
 Calculated as V(cell) = GAIN x ADC(cell) + OFFSET 
+
+`Write SYS_CTRL2 (0x05) – 0x40` CC_EN (Bit 6): Coulomb counter continuous operation enable - **repeat from above?**
+
+`Read register SYS_STAT (0x00) - 0x80` - CC_READY - fresh coulomb counter reading available
+
+`Write SYS_STAT (0x00) - 0x80` (will clear any error bits in register)
+
+`Read CC_HI (0x32) - 0xFF, CC_LO (0x33) - 0xB1, UNKNOWN (0x34) - 0xFF`  CC - Always returned as an atomic value if both high and low registers are read in the same transaction (using address auto-increment).
+
 
 
