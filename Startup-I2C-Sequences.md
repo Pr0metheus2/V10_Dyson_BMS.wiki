@@ -34,9 +34,9 @@ Annotated series of I2C traffic on battery 'startup' - ie on resetting the MCU.
 
 `Read CC_HI (0x32) - 0xFF, CC_LO (0x33) - 0xB1, UNKNOWN (0x34) - 0xFF`  CC - Always returned as an atomic value if both high and low registers are read in the same transaction (using address auto-increment).
 
-## General repeating pattern for the section below.
+**General repeating pattern for the section below.**
 
-This part seems to be repeated every few secs
+**This part seems to be repeated every few secs**
 
 
 Read VC1_HI (0x0C) + 39 bytes onwards - Cell voltages.
