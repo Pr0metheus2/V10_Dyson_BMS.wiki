@@ -12,7 +12,7 @@ Annotated series of I2C traffic on pulling vac trigger.
 
 `Write PROTECT2 (0x07) - 0x04` Overcurrent in discharge delay setting = 8mS, : Overcurrent in discharge threshold setting = 39mV **(repeat!)**
 
-Write PROTECT1 (0x06) - 0x82 - RSNS=1, short circuit disc delay = 70uS, short circuit threshold setting = 44mV
+`Write PROTECT1 (0x06) - 0x82` - RSNS=1, short circuit disc delay = 70uS, short circuit threshold setting = 44mV
 
 **Repeating block here:**
 
