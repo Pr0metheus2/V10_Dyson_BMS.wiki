@@ -25,11 +25,11 @@ Vdd (SQUARE PIN)
 
 Connection to status LEDs:
 
-#define LED_FILTER PIN_PA01
-#define LED_BLOCKED PIN_PA00
-#define LED_ERROR PIN_PA19 
+`#define LED_FILTER PIN_PA01`
+`#define LED_BLOCKED PIN_PA00`
+`#define LED_ERROR PIN_PA19 `
 
-//Battery charge/discharge indicators
-#define LED_BAT_LO PIN_PA25
-#define LED_BAT_MED PIN_PA24
-#define LED_BAT_HI PIN_PA18
+`//Battery charge/discharge indicators`
+`#define LED_BAT_LO PIN_PA25`
+`#define LED_BAT_MED PIN_PA24`
+`#define LED_BAT_HI PIN_PA18`
