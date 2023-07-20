@@ -14,7 +14,7 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 # Programming using SWD-capable programmer (eg Atmel ICE) and Microchip Studio 
 
-You need a working installation of Microchip Studio (you can obtain it for free at:  - during installation, you need to select support for SAMD20 architecture, but not the others).
+You need a working installation of Microchip Studio - you can obtain it for free from: [Microchip Studio](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio)- during installation, you need to select support for SAMD20 architecture, but not the others.
 
 The microcontroller is locked, with the security bit set, so the first job is to unlock it (this will erase the existing firmware completely).   
 
