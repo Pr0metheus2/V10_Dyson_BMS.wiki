@@ -40,7 +40,15 @@ Then, if you click the Read button next to the Device signature bar at the top, 
 
 This means the chip is now unlocked, and ready for reprogramming!
 
-Once this is done, you can compile and upload the firmware.  
+Once this is done, you can compile and upload the firmware.   (I will produce tested and 'ready to go' binaries - probably around Aug 23)
+
+For now, you'll have to build the project yourself.  Download the source code from the Git repository, and open the Project file using Microchip studio.
+Under the Debug menu, select Start without debugging (Ctrl+Alt+F5).  
+
+This will compile the code, and then upload it to the battery pack.
+From now, you should be good to go.  
+
+See the firmware user manual (when I've written it!).
 
 # Programming using a Raspberry PI (via GPIO pins)
 
