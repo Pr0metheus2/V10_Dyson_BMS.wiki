@@ -18,7 +18,7 @@ You need a working installation of Microchip Studio - you can obtain it for free
 
 The microcontroller is locked, with the security bit set, so the first job is to unlock it (this will erase the existing firmware completely).   
 
-Once you have the programmer connected and Microchip studio loaded, wake the pack from sleep by pressing the black trigger-button on the top.  Under Tools->Device Programming, select your programmer in the Tool, pulldown, set Device as ATSAMD20E15, Interface as SWD and click Apply. 
+Once you have the programmer connected and Microchip studio loaded, wake the pack from sleep by pressing the black trigger-button on the top.  Under Tools->Device Programming, select your programmer in the Tool pulldown, Device as ATSAMD20E15, Interface as SWD and click Apply. 
  
 ![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/f4a871e9-be90-49ae-b688-3175e48f79a4)
 
