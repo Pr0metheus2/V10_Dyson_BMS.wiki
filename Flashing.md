@@ -1,8 +1,8 @@
 # Identifying and preparing connection
 
-After dismantling the battery, identify the pinheader on the side of the pack.
+After dismantling the battery, identify the pinheader on the side of the circuit board.
 
-The pins are as shown (Check the square pin for orientation)
+The pins are as shown below: (Check the square pin for orientation)
 
 ![v10-pinouts-closeup](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c09138cd-342d-41ec-b5cb-d595553c9719)
 
