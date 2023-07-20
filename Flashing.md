@@ -22,6 +22,23 @@ Once you have the programmer connected and Microchip studio loaded, wake the pac
  
 ![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/f4a871e9-be90-49ae-b688-3175e48f79a4)
 
+If you click Read, you'll see a dialog like this:
+
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/5be82c87-e13d-48c5-acdc-4b3f8f4fc69f)
+
+This is because the Security bit is set.
+
+To clear it (**which will ERASE the existing firmware**), go into the Memories tab, and click the ERASE NOW button:
+
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/b0466a02-9222-492e-91b9-41c654d3ff1c)
+
+If you see "Erase device OK", this has been successful.
+
+Then, if you click the Read button next to the Device signature bar at the top, you'll see the following specs retrieved from the IC:
+
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/ab2495ce-e42d-4b03-8eb5-883b0ffc9e0b)
+
+This means the chip is now unlocked, and ready for reprogramming!
 
 Once this is done, you can compile and upload the firmware.  
 
