@@ -11,3 +11,15 @@ They are covered in a thin layer of lacquer, which can be removed with a small a
 You may or may not need the 3v3 pin depending on your programmer - if you're using an Atmel-ICE programmer, you will need it for VSense (sense voltage).  If you're using a Raspberry Pi, you do not need to connect to it.
 
 **Caution:** Remember, these pins are 'live' all the time, as are the battery pack terminals - make sure nothing shorts (especially to the 18650 terminals) or you are likely to kill the microcontroller.
+
+# Programming using SWD-capable programmer (eg Atmel ICE) and Microchip Studio 
+
+You need a working installation of Microchip Studio (you can obtain it for free at:  - during installation, you need to select support for SAMD20 architecture, but not the others).
+
+The microcontroller is locked, with the security bit set, so the first job is to unlock it (this will erase the existing firmware completely).   
+
+Once this is done, you can compile and upload the firmware.  
+
+# Programming using a Raspberry PI (via GPIO pins)
+
+Coming soon - proven to work, SD card image will be produced!
