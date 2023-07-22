@@ -48,7 +48,7 @@ Calculated as V(cell) = GAIN x ADC(cell) + OFFSET
 
 `Write SYS_STAT (0x00) - 0x80` (will clear any error bits in register)
 
-`Read CC_HI (0x32) - 0xFF, CC_LO (0x33) - 0xB1, UNKNOWN (0x34) - 0xFF`  CC - Always returned as an atomic value if both high and low registers are read in the same transaction (using address auto-increment).
+`Read CC_HI (0x32) - 0xFF, CC_LO (0x33) - 0xB1, CRC BYTE (0x34) - 0xFF`  CC - Always returned as an atomic value if both high and low registers are read in the same transaction (using address auto-increment).
 
 
 
