@@ -9,17 +9,17 @@ When in operation, the pack will display the battery segments indicating current
 
 Voltages:  
 
-Low segment <on>
-Medium segment <on if battery pack voltage >27.65V)
-High segment <illuminated if pack voltage > 28.5V)
+Low segment: _on_
+Medium segment: _on if battery pack voltage >27.65V_
+High segment: _illuminated if pack voltage > 28.5V_
 
 ## Charging
 
 When the pack is charging, the segments will illuminate in sequence to indicate the pack voltage.
 
-Low segment flashing: Pack voltage < 27.65V
-Medium segment flashing: Pack voltage >27.65V, < 28.5V
-High segment flashing: Pack voltage >28.5v
+Low segment flashing: _Pack voltage < 27.65V_
+Medium segment flashing: _Pack voltage >27.65V, < 28.5V_
+High segment flashing: _Pack voltage >28.5v_
 
 Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds (indicated by a very brief flash of the red LED in addition to the battery segments flashing) and then resume charging if the cell voltages have stabilised <4.15V.    After 20 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
 
