@@ -1,4 +1,4 @@
-## Startup
+## Startup and sleep
 
 When the pack wakes from sleep, it'll briefly light all the lights in sequence, and then turn them off again.
 After 30 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode.
