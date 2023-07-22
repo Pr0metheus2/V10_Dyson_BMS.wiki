@@ -12,7 +12,7 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 **Caution:** Remember, these pins are 'live' all the time, as are the battery pack terminals - make sure nothing shorts (especially to the 18650 terminals) or you are likely to kill the microcontroller.
 
-# Programming using SWD-capable programmer (eg Atmel ICE) and Microchip Studio 
+# Flash with SWD capable programmer
 
 You need a working installation of Microchip Studio - you can obtain it for free from: [Microchip Studio](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio)- during installation, you need to select support for SAMD20 architecture, but not the others.
 
@@ -50,6 +50,6 @@ From now, you should be good to go.
 
 See the firmware user manual (when I've written it!).
 
-# Programming using a Raspberry PI (via GPIO pins)
+# Flash with (just) a Raspberry Pi
 
 Coming soon - proven to work, SD card image will be produced!
