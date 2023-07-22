@@ -1,3 +1,6 @@
+**Note:  Unlocking the SAMD20 microcontroller for flashing involves removing the security protection, which erases the chip.**
+**There is (intentionally) no way to back up or restore the previous firmware, so it's a one-way journey!**
+
 # Identifying and preparing connection
 
 After dismantling the battery, identify the pinheader on the side of the circuit board.
