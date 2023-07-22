@@ -9,4 +9,6 @@ Current shunt resistor: 0.001 Ohm (R12, R001) for measuring pack current consump
 
 Two thermistors to monitor pack temperature  (RT1, RT2)
 
+There's a USART serial link (bidirectional) running at 115200baud between the vacuum cleaner and the battery (the two additional pins in the battery connector). Without correct bidirectional communications between the pack and the vacuum, the vacuum cleaner will not run. The stock pack also disables power output if comms are not established within a few hundred mS - my alternative firmware does not, on the offchance you might want to use the pack for powering something non-Dyson!
+
 The way the pack works is quite clever - the microcontroller can put the BMS IC to SHIP mode (ultra low power consumption), which turns off the 3v3 rail, meaning the MCU is powered down.  The BMS is woken up by either a powered charger being connected (as +v appears on the charge connector, it wakes the BMS from sleep), or by the trigger being pulled. As the BMS wakes, it brings up the 3v3 rail, waking the MCU!
