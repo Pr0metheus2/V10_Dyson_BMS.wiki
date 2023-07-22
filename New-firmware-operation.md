@@ -15,6 +15,15 @@ Medium segment: _on if battery pack voltage >27.65V_
 
 High segment: _illuminated if pack voltage > 28.5V_
 
+The pack will stop discharging and go back to Standby state if trigger is released.
+
+The pack will stop discharging and display an error code if it is no longer safe to discharge.  
+
+This will occur if any cell voltages hit 2.5V or less.  At the moment, pack overtemperature faults are not monitored - this will be addressed in a future release.  In addition, the BMS will cut power if an overcurrent fault occurs, but this is not fully displayed to the user. Future implementation will!
+
+
+Once power is cut, 5 slow red flashes will show on the RED error LED. (this will be improved with an error code to indicate the issue.
+
 ## Charging
 
 When the pack is charging, the segments will illuminate in sequence to indicate the pack voltage.
