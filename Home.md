@@ -9,3 +9,5 @@ This firmware allows you to unlock the pack again, rebalance it, replace the cel
 Take control of your packs!
 
 (Even better, you can do it with a Raspberry Pi as the programmer, so you don't even need to buy expensive hardware to do it - more info on this to follow!)
+
+![v10small](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/1e88cf50-33de-437f-a9fb-07bd52d1e4b9)
