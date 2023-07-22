@@ -1,0 +1,34 @@
+## Startup
+
+When the pack wakes from sleep, it'll briefly light all the lights in sequence, and then turn them off again.
+After 30 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode.
+
+## Operation
+
+When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting under-load voltage.  Eventually, when coulomb charge counter use is implemented, battery usage will be more accurate.
+
+Voltages:  
+
+Low segment <on>
+Medium segment <on if battery pack voltage >27.65V)
+High segment <illuminated if pack voltage > 28.5V)
+
+## Charging
+
+When the pack is charging, the segments will illuminate in sequence to indicate the pack voltage.
+
+Low segment flashing: Pack voltage < 27.65V
+Medium segment flashing: Pack voltage >27.65V, < 28.5V
+High segment flashing: Pack voltage >28.5v
+
+Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds (indicated by a very brief flash of the red LED in addition to the battery segments flashing) and then resume charging if the cell voltages have stabilised <4.15V.    After 20 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
+
+If the charger is disconnected while charging is in progress, a series of brief red flashes will show if the pack is out of balance.
+No red flashes - pack is well balanced, with highest and lowest cell voltage within 50mV of each other.
+Each red flash indcates a 50mV difference between highest and lowest cell voltages.
+
+Once charging is terminated, the pack will display the startup/shutdown LED sequence, and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected.
+
+## Error codes
+
+Not yet implemented.
