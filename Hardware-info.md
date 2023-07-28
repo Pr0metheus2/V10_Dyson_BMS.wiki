@@ -5,7 +5,7 @@ Battery Management IC:  Texas Instruments BQ7693 U03 [Datasheet](https://www.ti.
 
 Mosfet for low side switching - Nexperia PSMN1R0-40YLD N-channel 40 V, 1.1 mΩ, 280 A logic level MOSFET [Datasheet](https://assets.nexperia.com/documents/data-sheet/PSMN1R0-40YLD.pdf)
 
-Cells themselves are several different types.  One pack I have has Molicell INR-18650-P26A cells, rated at 30A discharge current, min voltage 2.5v.
+Cells themselves are several different types.  One pack I have has [Molicell INR-18650-P26A](https://www.molicel.com/cn/wp-content/uploads/INR18650P26A-V2-80087.pdf) cells, rated at 30A discharge current, min voltage 2.5v.
 
 Current shunt resistor: 0.001 Ohm (R12, R001) for measuring pack current consumption
 
