@@ -56,3 +56,7 @@ See the firmware user manual (when I've written it!).
 # Flash with (just) a Raspberry Pi
 
 Coming soon - proven to work, SD card image will be produced!
+
+Raspberry Pi connections:
+
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   Image from [IOsoft.blog](https://iosoft.blog)
