@@ -44,13 +44,13 @@ If there's an error while charging or discharging, an error code sequence will b
 
 Number of red flashes and their meaning:
 
-1. 	**BMS_ERR_PACK_OVERTEMP	** //Pack thermistor reading exceeded MAX_PACK_TEMPERATURE - default 60'C
-2.	**BMS_ERR_PACK_UNDERTEMP  ** //Pack is below -40 if attempting discharge, or -0 if attempting charge.
-3.	**BMS_ERR_CELL_FAIL	** //A cell voltage is below 2V, so the pack will not attempt to charge or discharge, until it is replaced (or manually charged with a LiIon charger/PSU)
-4.	**BMS_ERR_SHORTCIRCUIT	** //BMS detected short circuit
-5.	**BMS_ERR_OVERCURRENT	** //BMS detected overcurrent fault
-6.	**BMS_ERR_UNDERVOLTAGE	** //BMS detected undervoltage state
-7.	**BMS_ERR_OVERVOLTAGE	** //BMS detected overvoltage state
-8.	**BMS_ERR_I2C_FAIL	** //Unable to talk to the BQ7693 IC - very bad!
+1. 	**BMS_ERR_PACK_OVERTEMP** //Pack thermistor reading exceeded MAX_PACK_TEMPERATURE - default 60'C
+2.	BMS_ERR_PACK_UNDERTEMP  ** //Pack is below -40 if attempting discharge, or -0 if attempting charge.
+3.	BMS_ERR_CELL_FAIL	** //A cell voltage is below 2V, so the pack will not attempt to charge or discharge, until it is replaced (or manually charged with a LiIon charger/PSU)
+4.	BMS_ERR_SHORTCIRCUIT	** //BMS detected short circuit
+5.	BMS_ERR_OVERCURRENT	** //BMS detected overcurrent fault
+6.	BMS_ERR_UNDERVOLTAGE	** //BMS detected undervoltage state
+7.	BMS_ERR_OVERVOLTAGE	** //BMS detected overvoltage state
+8.	BMS_ERR_I2C_FAIL	** //Unable to talk to the BQ7693 IC - very bad!
 
 Releasing the trigger, or unplugging the charger, will clear the error.
