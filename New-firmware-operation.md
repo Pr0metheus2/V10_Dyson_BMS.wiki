@@ -1,11 +1,11 @@
 ## Startup and sleep
 
 When the pack wakes from sleep, it'll briefly light all the lights in sequence, and then turn them off again.
-After 30 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode.
+After 60 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode.
 
 ## Operation
 
-When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting under-load voltage.  Eventually, when coulomb charge counter use is implemented, battery usage will be more accurate.
+When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting how the voltage sags under-load voltage.  Eventually, when coulomb charge counter use is implemented, battery usage will be more accurate.
 
 ### Voltages:  
 
@@ -19,10 +19,7 @@ The pack will stop discharging and go back to Standby state if trigger is releas
 
 The pack will stop discharging and display an error code if it is no longer safe to discharge.  
 
-This will occur if any cell voltages hit 2.5V or less.  At the moment, pack overtemperature faults are not monitored - this will be addressed in a future release.  In addition, the BMS will cut power if an overcurrent fault occurs, but this is not fully displayed to the user. Future implementation will!
-
-
-Once power is cut, 5 slow red flashes will show on the RED error LED. (this will be improved with an error code to indicate the issue.
+This will occur if any cell voltages hit 2.5V or less. 
 
 ## Charging
 
@@ -43,4 +40,17 @@ Once charging is terminated, the pack will display the startup/shutdown LED sequ
 
 ## Error codes
 
-Not yet implemented.
+If there's an error while charging or discharging, an error code sequence will be displayed by the red LED.  You can work out the error by the number of red flashes:
+
+Number of red flashes:
+
+1. 	BMS_ERR_PACK_OVERTEMP,	//Pack thermistor reading exceeded MAX_PACK_TEMPERATURE - default 60'C
+2.	BMS_ERR_PACK_UNDERTEMP, //Pack is below -40 if attempting discharge, or -0 if attempting charge.
+3.	BMS_ERR_CELL_FAIL,	//A cell voltage is below safe minimum and will need replacing.
+4.	BMS_ERR_SHORTCIRCUIT,	//BMS detected short circuit
+5.	BMS_ERR_OVERCURRENT,	//BMS detected overcurrent fault
+6.	BMS_ERR_UNDERVOLTAGE,	//BMS detected undervoltage state
+7.	BMS_ERR_OVERVOLTAGE,	//BMS detected overvoltage state
+8.	BMS_ERR_I2C_FAIL,	//Unable to talk to the BQ7693 IC - very bad!
+
+Releasing the trigger, or unplugging the charger, will reset the pack.
