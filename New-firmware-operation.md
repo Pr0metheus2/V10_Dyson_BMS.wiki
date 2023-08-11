@@ -46,7 +46,7 @@ Number of red flashes:
 
 1. 	BMS_ERR_PACK_OVERTEMP	//Pack thermistor reading exceeded MAX_PACK_TEMPERATURE - default 60'C
 2.	BMS_ERR_PACK_UNDERTEMP  //Pack is below -40 if attempting discharge, or -0 if attempting charge.
-3.	BMS_ERR_CELL_FAIL	//A cell voltage is below safe minimum and will need replacing.
+3.	BMS_ERR_CELL_FAIL	//A cell voltage is below 2V, so the pack will not attempt to charge or discharge, until it is replaced (or manually charged with a LiIon charger/PSU)
 4.	BMS_ERR_SHORTCIRCUIT	//BMS detected short circuit
 5.	BMS_ERR_OVERCURRENT	//BMS detected overcurrent fault
 6.	BMS_ERR_UNDERVOLTAGE	//BMS detected undervoltage state
