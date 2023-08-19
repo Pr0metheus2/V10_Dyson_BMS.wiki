@@ -21,7 +21,9 @@ Download the Raspberry Pi Autoflash image from the project's Releases section, u
 
 Make connections between the pack and the Pi's GPIO pins as follows:
 
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   Image from [IOsoft.blog](https://iosoft.blog)
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   
+
+Image from [IOsoft.blog](https://iosoft.blog)
 
 **NB Do NOT need to connect 3.3v, just the pins above**
 
