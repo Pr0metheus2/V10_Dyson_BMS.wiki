@@ -25,7 +25,7 @@ Make connections between the pack and the Pi's GPIO pins as follows:
 
 Image from [IOsoft.blog](https://iosoft.blog)
 
-**NB You should not connect 3.3v, just the pins above**
+**NB You should not connect 3.3v, just the four pins above**
 
 Insert the SD/MicroSD card into the Pi.
 
