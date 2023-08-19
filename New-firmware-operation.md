@@ -1,11 +1,11 @@
 ## Startup and sleep
 
 When the pack wakes from sleep, it'll briefly light all the lights in sequence, and then turn them off again.
-After 60 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode.
+After 60 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode where it consumes a minimal standby current.
 
 ## Operation
 
-When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting how the voltage sags under-load voltage.  Eventually, when coulomb charge counter use is implemented, battery usage will be more accurate.
+When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting how the voltage sags under load.  Eventually, when coulomb charge counter use is implemented, battery capacity will be more accurate.
 
 ### Voltages:  
 
@@ -51,6 +51,6 @@ Number of red flashes and their meaning:
 5.	**BMS_ERR_OVERCURRENT** BMS detected overcurrent fault
 6.	**BMS_ERR_UNDERVOLTAGE** BMS detected undervoltage state
 7.	**BMS_ERR_OVERVOLTAGE** BMS detected overvoltage state
-8.	**BMS_ERR_I2C_FAIL** Unable to talk to the BQ7693 IC - very bad!
+8.	**BMS_ERR_I2C_FAIL** Unable to talk to the BQ7693 IC - probably fatal hardware error.
 
 Releasing the trigger, or unplugging the charger, will clear the error.
