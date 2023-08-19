@@ -2,7 +2,7 @@
 
 The purpose of this project is to produce replacement firmware for the Battery Management System (BMS) in Dyson V10 series vacuum cleaner battery packs - shown below.
 
-![v10](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/e20f2a23-f0c1-4dc7-bc3f-2166351021cd)
+![v10-closeup](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/9c3c997c-1c46-4f77-aa3a-e4a8f9b940f4)
 
 It's needed because the original, 'stock' firmware will permanently disable the pack if certain cell faults occur (such as out-of-balance >300mV).  Even replacing the cells will not allow the pack to work again, confining it permanently to eWaste.  This is **not cool**.
 
