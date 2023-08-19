@@ -15,6 +15,24 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 **Caution: Remember, these pins are 'live' all the time, as are the battery pack terminals - make sure nothing shorts (especially to the 18650 terminals) or you are likely to kill the microcontroller.**
 
+# Flashing with a Raspberry Pi as the programmer
+
+Download the Raspberry Pi Autoflash image from the project's Releases section, unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using).
+
+Make connections between the pack and the Pi's GPIO pins as follows:
+
+![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   Image from [IOsoft.blog](https://iosoft.blog)
+
+**NB Do NOT need to connect 3.3v, just the pins above**
+
+Insert the SD/MicroSD card into the Pi.
+
+Wake up the battery pack by pushing the little black 'lever' on the top.
+
+Power up the Pi.  If you have a monitor connected, it'll make it easier to see what is going on, especially if there is a problem, but it isn't _absolutely_ necessary.
+
+Boot-up and programming takes several minutes - you'll know it's done because the pack will do a light sequence.  You can now disconnect the cables and power down the Pi.
+
 # Flash with SWD capable programmer
 
 You need a working installation of Microchip Studio - you can obtain it for free from: [Microchip Studio](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio)- during installation, you need to select support for SAMD20 architecture, but not the others.
@@ -50,13 +68,3 @@ Under the Debug menu, select Start without debugging (Ctrl+Alt+F5).
 
 This will compile the code, and then upload it to the battery pack.
 From now, you should be good to go.  
-
-See the firmware user manual (when I've written it!).
-
-# Flash with (just) a Raspberry Pi
-
-Coming soon - proven to work, SD card image will be produced!
-
-Raspberry Pi connections:
-
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   Image from [IOsoft.blog](https://iosoft.blog)
