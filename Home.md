@@ -1,6 +1,6 @@
 ## Welcome to the Unofficial Dyson V10 Battery Management System firmware page!
 
-The purpose of this project is to produce replacement firmware for the V10 Battery Management System for Dyson vacuum cleaner battery packs.
+The purpose of this project is to produce replacement firmware for the Battery Management System (BMS) in Dyson V10 series vacuum cleaner battery packs - shown below.
 
 ![v10](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/e20f2a23-f0c1-4dc7-bc3f-2166351021cd)
 
