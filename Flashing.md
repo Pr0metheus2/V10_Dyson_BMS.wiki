@@ -17,6 +17,8 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 # Flashing with a Raspberry Pi as the programmer
 
+This should work with any generation of Raspberry Pi - 1/2/3/4, Zero/ZeroW/Zero2W.  It won't work with a Pi Pico Microcontroller though.
+
 Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/davidmpye/V10_Dyson_BMS/releases/), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using). 
 
 Make connections between the pack and the Pi's GPIO pins as follows:
