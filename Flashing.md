@@ -17,8 +17,7 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 # Flashing with a Raspberry Pi as the programmer
 
-This **does not work with a Pi 4** - I don't yet know why.
-It does work with a Pi 1/2/3, or Zero/Zero W.
+Updated version of the image (1.0.1 onwards) should now work with all models of Pi, including the Pi 4.
 
 Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/davidmpye/V10_Dyson_BMS/releases/), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using). 
 
