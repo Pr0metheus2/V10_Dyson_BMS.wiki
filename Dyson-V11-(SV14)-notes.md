@@ -2,7 +2,7 @@
 
 Pack hardware is quite similar, with an upgraded low-power version of the SAMD20 and the same BMS IC.
 
-The pack uses the same programming/serial debug header as the SV12 (V10) that this firmware uses.
+The pack uses the same programming/serial debug header pinout as the SV12 (V10) that this firmware uses.
 
 There are a number of differences, which prevents the firmware from working, if flashed onto the SV14.
 
@@ -12,7 +12,7 @@ These differences are:
 
 * Different serial comms - more complicated serial communication protocol with the cleaner.
 
-* The charging control pin is wired onto a different pin.  It is wired up to PA01.
+* The charging control pin is wired onto a different pin.  It is wired up to PIN_PA01.
 
 So, by making a couple of simple changes to config.h to use the adapted charge pin, it's possible to charge the pack.
 However, until the serial protocol is figured out, it won't operate the cleaner.
