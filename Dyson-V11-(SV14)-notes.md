@@ -4,7 +4,7 @@ Pack hardware is quite similar, with an upgraded low-power version of the SAMD20
 
 The pack uses the same programming/serial debug header pinout as the SV12 (V10) that this firmware uses.
 
-There are a number of differences, which prevents the firmware from working, if flashed onto the SV14.
+There are a number of differences, which prevents the firmware from working properly, if flashed onto the SV14.
 
 These differences are:
 
