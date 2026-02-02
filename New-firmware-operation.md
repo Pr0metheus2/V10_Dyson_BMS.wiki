@@ -5,31 +5,20 @@ After 60 seconds with no events (ie trigger, plugging in charger, the pack will 
 
 ## Operation
 
-When in operation, the pack will display the battery segments indicating current pack voltage.  These will tend to be less than full, reflecting how the voltage sags under load.  Eventually, when coulomb charge counter use is implemented, battery capacity will be more accurate.
+When in operation, the pack will display the battery state of charge using the charge LEDs.  It does this by using the 'Coulomb counter' feature of the BMS IC.
+
+In order for it to work, it'll take a full charge and discharge cycle to calibrate to the full capacity of the battery is, so it can display state of charge accurately.
+
+Each LED indicates a 1/3 of the battery capacity remaining - so, 1 led indicates ~1/3 of the battery capacity is remaining.  This is how much charge can leave the battery before a cell will reach the low-cutoff voltage, and the pack will then not discharge any further.
 
 ### Voltages:  
 
-* Low segment: _on_
-
-* Medium segment: _on if battery pack voltage >27.65V_
-
-* High segment: _illuminated if pack voltage > 28.5V_
-
 The pack will stop discharging and go back to Standby state if trigger is released.
-
-The pack will stop discharging and display an error code if it is no longer safe to discharge.  
-
-This will occur if any cell voltages hit 2.5V or less. 
+Once the battery is in a low voltage state (ie flat) it will not discharge further, and will need to be recharged before it can be used again.
 
 ## Charging
 
-When the pack is charging, the segments will illuminate in sequence to indicate the pack voltage.
-
-* Low segment flashing: _Pack voltage < 27.65V_
-
-* Medium segment flashing: _Pack voltage >27.65V, < 28.5V_
-
-* High segment flashing: _Pack voltage >28.5v_
+When the pack is charging, the segments will illuminate in sequence to indicate the state of charge (again, based on the coulomb counter BMS feature).  
 
 Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds and then resume charging if the cell voltages have stabilised <4.15V.    After 20 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
 
