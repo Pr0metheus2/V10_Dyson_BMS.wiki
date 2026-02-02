@@ -45,3 +45,5 @@ Number of red flashes and their meaning:
 8.	**BMS_ERR_I2C_FAIL** Unable to talk to the BQ7693 IC - probably fatal hardware error.
 
 Releasing the trigger, or unplugging the charger, will clear the error.
+
+Note:  If you have an error of one cell being undervolt (you can tell which one by looking at the pack UART debug output), despite the cell voltage being fine, check its' fuse on the PCB - if they blow, the firmware will see the input as floating, and the cell having no voltage.  See [this issue](https://github.com/davidmpye/V10_Dyson_BMS/issues/20)
