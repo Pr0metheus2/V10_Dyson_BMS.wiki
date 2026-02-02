@@ -6,7 +6,7 @@ The purpose of this project is to produce replacement firmware for the Battery M
 
 It's needed because the original, 'stock' firmware will permanently disable the pack if certain cell faults occur (such as out-of-balance >300mV).  Even replacing the cells will not allow the pack to work again, confining it permanently to eWaste.  This is **not cool**.
 
-In addition, the stock firmware requires serial communication with a Dyson vacuum cleaner - if no cleaner is connected, the pack will not start.  This firmware removes that feature, so you could use the pack to supply power to another device you own.
+In addition, the stock firmware requires serial communication with a Dyson vacuum cleaner - if no cleaner is connected, the pack will not start.  This firmware removes that requirement, so you can use the pack to supply power to another device you own if you like.
 
 This firmware allows you to unlock the pack again, rebalance it, replace the cells, use it for a different purpose, even!  Whatever you want.
 
