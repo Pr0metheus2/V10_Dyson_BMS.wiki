@@ -11,6 +11,8 @@ In order for it to work, it'll take a full charge and discharge cycle to calibra
 
 Each LED indicates a 1/3 of the battery capacity remaining - so, 1 led indicates ~1/3 of the battery capacity is remaining.  This is how much charge can leave the battery before a cell will reach the low-cutoff voltage, and the pack will then not discharge any further.
 
+The other error LEDs (filter not present/seated correctly, and obstruction) will illuminate as expected when the vacuum cleaner reports them over the UART link.  
+
 ### Voltages:  
 
 The pack will stop discharging and go back to Standby state if trigger is released.
