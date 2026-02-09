@@ -7,9 +7,9 @@ If you power up a pack without a vacuum cleaner, and listen on the UART debug pi
 This is, at least partly, designed to be human-readable, and gives the temperature outputs, the voltages of each of the cells, and the state.
 Some version info:
 
-0248FB.00.20.002.0007
-release - b3d6ba0
-Config 21700403 660000
+`0248FB.00.20.002.0007`
+`release - b3d6ba0`
+`Config 21700403 660000`
 
 A series of logged events, I think, about idle/discharge etc, then a repeated 'current status' line, with cell voltages, thermistor readouts, then the pack signs out with:
 
