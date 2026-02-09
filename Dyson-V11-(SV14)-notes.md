@@ -1,6 +1,4 @@
-### SV14 (Dyson V11)
-
-## Please note that my firmware **does not** support V11 packs presently, as the serial protocol is different, and has not yet been reverse engineered.   Once it has been figured out, I'll update this page.  In the meantime, if you beat me to it - great, please submit a pull request :-)
+**Please note that my firmware **does not** support V11 packs presently, as the serial protocol is different, and has not yet been reverse engineered.   Once it has been figured out, I'll update this page.  In the meantime, if you beat me to it - great, please submit a pull request :-)**
 
 Pack hardware is quite similar, with an upgraded low-power version of the SAMD20 and the same BMS IC.
 
