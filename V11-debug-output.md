@@ -3,6 +3,7 @@ Some debug output:
 If you power up a pack without a vacuum cleaner, and listen on the UART debug pins (so this is on the side of the pack, next to programming header, *NOT* the pins that communicate with the cleaner), you get the following output:
 
 ` 215.90 S:Dischg      R:None      L:None      I:T-- O:PS- V: 4.054 4.061 4.058 4.055 4.049 4.052 4.047  P: 28.390  T: 15.47 15.60  C: -0.008  A: 82.14 82.14 0 0  G: 80.70  D: 41 483 16 392*
+
  216.74 S:Dischg      R:None      L:None      I:T-- O:PS- V: 4.054 4.061 4.058 4.055 4.049 4.052 4.047  P: 28.397  T: 15.50 15.60  C: 0.000  A: 82.15 82.15 0 5527  G: 80.70  D: 41 483 16 392
  216.99 S:Dischg      R:None      L:None      I:T-- O:PS- V: 4.054 4.061 4.058 4.055 4.049 4.052 4.047  P: 28.397  T: 15.50 15.60  C: 0.000  A: 82.15 82.15 0 5527  G: 80.70  D: 41 483 16 392
  217.24 S:Dischg      R:None      L:None      I:T-- O:PS- V: 4.054 4.061 4.058 4.055 4.049 4.052 4.047  P: 28.390  T: 15.62 15.60  C: -0.008  A: 82.15 82.15 0 5526  G: 80.70  D: 41 483 16 392
