@@ -8,7 +8,9 @@ This is, at least partly, designed to be human-readable, and gives the temperatu
 Some version info:
 
 `0248FB.00.20.002.0007`
+
 `release - b3d6ba0`
+
 `Config 21700403 660000`
 
 A series of logged events, I think, about idle/discharge etc, then a repeated 'current status' line, with cell voltages, thermistor readouts, then the pack signs out with:
