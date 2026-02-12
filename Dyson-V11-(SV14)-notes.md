@@ -19,9 +19,7 @@ However, until the serial protocol is figured out, it won't operate the cleaner.
 
 What I have noticed with a few experiements on an original FW pack, which might give some clues how it works:
 
-Comms on the red wire appears to be bidirectional - I suspect the cleaner and pack are doing bidirectional comms on this pin, but it's a struggle to work out (when snooping the wire) what is coming from the pack, and what is coming from the cleaner.
-
-The black wire I think is also bidirectional - but is used to transmit info about whether the cleaner is in BOOST, ECO or MED mode.  If you connect just the red wire, the cleaner and pack will operate but the cleaner will remain in MED mode and the button won't allow it to shift to ECO or MID.
+The red wire on the serial connector is bidirectional data - but it's easiest to tap the data at the cleaner end (in my experiments, so far) - see Issues for details.
 
 The pack comms must be more sophisticated, (as well as with better security), because the screen displays battery lifespan, so it must know the state of the pack's coulomb counter at the very least.
 
