@@ -7,7 +7,7 @@ After dismantling the battery, identify the pinheader on the side of the circuit
 
 The pins are as shown below: (Check the square pin for orientation)
 
-![v10-pinouts-closeup](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c09138cd-342d-41ec-b5cb-d595553c9719)
+![v10-pinouts-closeup](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/BMS_wiring.png)
 
 They are covered in a thin layer of lacquer, which can be removed with a small abrasive fibreglass pencil, or very carefully with some fine wet-and-dry sandpaper or similar.  Once this is done, you can connect wires to the pads - I found it easiest and most reliable to solder wires to them.
 
@@ -19,11 +19,11 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 Updated version of the image (1.0.1 onwards) should now work with all models of Pi, including the Pi 4.
 
-Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/davidmpye/V10_Dyson_BMS/releases/), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using). 
+Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using). 
 
 Make connections between the pack and the Pi's GPIO pins as follows:
 
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/c4199e5b-cb2e-439c-9759-37bef5978ee8)   
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/RaspberryPi_wiring.png)   
 
 Image from [IOsoft.blog](https://iosoft.blog)
 
@@ -45,23 +45,23 @@ The microcontroller is locked, with the security bit set, so the first job is to
 
 Once you have the programmer connected and Microchip studio loaded, wake the pack from sleep by pressing the black trigger-button on the top.  Under Tools->Device Programming, select your programmer in the Tool pulldown, Device as ATSAMD20E15, Interface as SWD and click Apply. 
  
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/f4a871e9-be90-49ae-b688-3175e48f79a4)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE.png)
 
 If you click Read, you'll see a dialog like this:
 
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/5be82c87-e13d-48c5-acdc-4b3f8f4fc69f)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-error.png)
 
 This is because the Security bit is set.
 
 To clear it (**which will ERASE the existing firmware**), go into the Memories tab, and click the ERASE NOW button:
 
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/b0466a02-9222-492e-91b9-41c654d3ff1c)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-2.png)
 
 If you see "Erase device OK", this has been successful.
 
 Then, if you click the Read button next to the Device signature bar at the top, you'll see the following specs retrieved from the IC:
 
-![image](https://github.com/davidmpye/V10_Dyson_BMS/assets/2261985/ab2495ce-e42d-4b03-8eb5-883b0ffc9e0b)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-3.png)
 
 This means the chip is now unlocked, and ready for reprogramming!
 

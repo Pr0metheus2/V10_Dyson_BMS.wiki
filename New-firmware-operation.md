@@ -1,7 +1,7 @@
 ## Startup and sleep
 
-When the pack wakes from sleep, it'll briefly light all the lights in sequence, and then turn them off again.
-After 60 seconds with no events (ie trigger, plugging in charger, the pack will replay the same light sequence, and return to sleep mode where it consumes a minimal standby current.
+When the pack wakes from sleep due to trigger pressed, it will show battery charge level. When wake up due to charger connected, it will show battery level and breathing charging light.
+After 60 seconds with no events (i.e. trigger, plugging in charger, the battery goes to sleep mode where it consumes a minimal standby current.
 
 ## Operation
 
@@ -27,7 +27,7 @@ Once the highest cell in the pack hits 4.15V, the pack will pause charging for 3
 If the charger is disconnected while charging is in progress, a series of brief red flashes will show if the pack is out of balance.  If no red flashes show, the pack is well balanced, with highest and lowest cell voltage within 50mV of each other.
 Each red flash (if shown) indcates a 50mV difference between highest and lowest cell voltages.
 
-Once charging is terminated, the pack will display the startup/shutdown LED sequence, and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected.
+Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. When charged is disconnected during charging, battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
 
 ## Error codes
 
