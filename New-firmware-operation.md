@@ -22,7 +22,7 @@ Once the battery is in a low voltage state (ie flat) it will not discharge furth
 
 When the pack is charging, the segments will illuminate in sequence to indicate the state of charge (again, based on the coulomb counter BMS feature).  
 
-Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds and then resume charging if the cell voltages have stabilised <4.15V.    After 20 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
+Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds and then resume charging if the cell voltages have stabilised <4.15V.    After 10 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
 
 If the charger is disconnected while charging is in progress, a series of brief red flashes will show if the pack is out of balance.  If no red flashes show, the pack is well balanced, with highest and lowest cell voltage within 50mV of each other.
 Each red flash (if shown) indcates a 50mV difference between highest and lowest cell voltages.
