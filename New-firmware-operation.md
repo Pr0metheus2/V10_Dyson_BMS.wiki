@@ -7,7 +7,7 @@ After 60 seconds with no events (i.e. trigger, plugging in charger, the battery 
 
 When in operation, the pack will display the battery state of charge using the charge LEDs.  It does this by using the 'Coulomb counter' feature of the BMS IC.
 
-In order for it to work, it'll take a full charge and discharge cycle to calibrate to the full capacity of the battery is, so it can display state of charge accurately.
+In order for 'Coulomb counter' to work properly, battery needs to be calibrated from a full discharge to full charge cycle, so it can display state of charge accurately. Please, do a full discharge/charge cycle after firmware flash.
 
 Each LED indicates a 1/3 of the battery capacity remaining - so, 1 led indicates ~1/3 of the battery capacity is remaining.  This is how much charge can leave the battery before a cell will reach the low-cutoff voltage, and the pack will then not discharge any further.
 
@@ -16,7 +16,7 @@ The other error LEDs (filter not present/seated correctly, and obstruction) will
 ### Voltages:  
 
 The pack will stop discharging and go back to Standby state if trigger is released.
-Once the battery is in a low voltage state (ie flat) it will not discharge further, and will need to be recharged before it can be used again.
+Once the battery is in a low voltage state (ie flat) it will not discharge further, and will need to be recharged before it can be used again. In this case, if any cell reaches 2.5V, battery shows Blue #1 flashing 5 times. This pattern repeats while the trigger remains pressed.
 
 ## Charging
 
@@ -25,9 +25,9 @@ When the pack is charging, the segments will illuminate in sequence to indicate 
 Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds and then resume charging if the cell voltages have stabilised <4.15V.    After 10 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
 
 If the charger is disconnected while charging is in progress, a series of brief red flashes will show if the pack is out of balance.  If no red flashes show, the pack is well balanced, with highest and lowest cell voltage within 50mV of each other.
-Each red flash (if shown) indcates a 50mV difference between highest and lowest cell voltages.
+Each red flash (if shown) indcates a 50mV difference between highest and lowest cell voltages. However, one red flash is still not a problem, if cells are healthy, it should dissapear after battery fully charged. 
 
-Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. When charged is disconnected during charging, battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
+Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. If charged is disconnected during charging or after charging done (within 1 min.), battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
 
 ## Error codes
 
