@@ -1,7 +1,7 @@
 ## Startup and sleep
 
 When the pack wakes from sleep due to trigger pressed, it will show battery charge level. When wake up due to charger connected, it will show battery level and breathing charging light.
-After 60 seconds with no events (i.e. trigger, plugging in charger, the battery goes to sleep mode where it consumes a minimal standby current.
+After 60 seconds with no events (i.e. trigger, plugging in charger, the battery goes into sleep mode where it consumes a minimal standby current.
 
 ## Operation
 
