@@ -72,3 +72,7 @@ Under the Debug menu, select Start without debugging (Ctrl+Alt+F5).
 
 This will compile the code, and then upload it to the battery pack.
 From now, you should be good to go.  
+
+# Flash with OpenOCD
+
+Flashing with OpenOCD and 'WCH-LinkE' programmer is possible only when battery is already unlocked by RaspberryPi or by Atmel-ICE. Flashing script is in Documents folder. Programmer available [HERE](https://www.aliexpress.com/item/1005004881582037.html?aff_fcid=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&terminal_id=6984eb4bfcb845f6bb439c57515ac40e&afSmartRedirect=y). This is because clone programmers does not properly handle internal Reset PIN.
