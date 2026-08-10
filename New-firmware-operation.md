@@ -13,7 +13,7 @@ Each LED indicates a 1/3 of the battery capacity remaining - so, 1 led indicates
 
 The other error LEDs (filter not present/seated correctly, and obstruction) will illuminate as expected when the vacuum cleaner reports them over the UART link.  
 
-### Voltages:  
+### Voltages  
 
 The pack will stop discharging and go back to Standby state if trigger is released.
 Once the battery is in a low voltage state (ie flat) it will not discharge further, and will need to be recharged before it can be used again. In this case, if any cell reaches 2.5V, battery shows Blue #1 flashing 5 times. This pattern repeats while the trigger remains pressed.
