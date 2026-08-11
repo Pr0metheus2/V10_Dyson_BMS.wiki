@@ -19,7 +19,7 @@ You may or may not need the 3v3 pin depending on your programmer - if you're usi
 
 Updated version of the image (1.0.1 onwards) should now work with all models of Pi, including the Pi 4.
 
-Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using). 
+Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using) by using BalenaEtcher if you are using Windows. 
 
 Make connections between the pack and the Pi's GPIO pins as follows:
 
