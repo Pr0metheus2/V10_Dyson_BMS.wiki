@@ -75,7 +75,7 @@ From now, you should be good to go.
 
 # Flash with OpenOCD
 
-Flashing with OpenOCD and 'WCH-LinkE' programmer is possible only when battery is already unlocked by RaspberryPi or by Atmel-ICE. Flashing script is in Documents folder. Programmer available [HERE](https://www.aliexpress.com/item/1005004881582037.html?aff_fcid=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&terminal_id=6984eb4bfcb845f6bb439c57515ac40e&afSmartRedirect=y). This limitation is because because clone programmers do not handle properly internal RST PIN.
+Flashing with OpenOCD and 'WCH-LinkE' programmer is possible only after the battery was already unlocked by RaspberryPi or by Atmel-ICE. Flashing script is in Documents folder. Programmer available [HERE](https://www.aliexpress.com/item/1005004881582037.html?aff_fcid=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&terminal_id=6984eb4bfcb845f6bb439c57515ac40e&afSmartRedirect=y). This limitation is because because clone programmers do not handle properly internal RST PIN.
 
 ![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/WCH-LinkE.png)
 ![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/WCH-LinkE_pinout.png)
