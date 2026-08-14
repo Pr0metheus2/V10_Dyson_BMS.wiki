@@ -29,29 +29,34 @@ Each red flash (if shown) indcates a 50mV difference between highest and lowest 
 
 Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. If charged is disconnected during charging or after charging done (within 1 min.), battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
 
-## Viewing Total battery capacity and Firmware version
+## Viewing Total Battery Capacity and Firmware Version
 
-Trigger gestures for Learned total battery capacity & Firmware version available only during active charging:
+* **Note 1:** Trigger input is ignored during display and until released, preventing retriggering.
+* **Note 2:** Trigger gestures for learned total battery capacity and firmware version are available only during active charging
 
-- ### Hold trigger for cca 5 seconds to display learned Total battery capacity
-- ### Press trigger 5 times within 5 seconds to display Firmware version.
+### 1. Learned Total Battery Capacity
+**Gesture:** Hold trigger for ~5 seconds.
 
-- Battery capacity display:
+* **Display format:** Shows `(total_pack_capacity / 10)` as three zero-padded digits using LEDs.
+  * **Blue #1:** Thousands digit
+  * **Blue #2:** Hundreds digit
+  * **Blue #3:** Tens digit
+* **Timing:** Each digit uses 250 ms flashes with 1-second pauses between sections.
+  * *Example (1850 mAh):* **Blue #1** = 1 flash | **Blue #2** = 8 flashes | **Blue #3** = 5 flashes
+  * *Example (2100 mAh):* **Blue #1** = 2 flashes | **Blue #2** = 1 flash | **Blue #3** = 0 flashes
 
-    - Shows (total_pack_capacity / 10) as three zero-padded digits.
-    - Blue#1, Blue#2, Blue#3 represent thousands, hundreds, tens.
-    - Each digit uses 250 ms flashes with one-second pauses between sections.
-        - Example: 1850 mAh: Blue#1 - 1 flash, Blue#2 - 8 flashes, Blue#3 - 5 flashes
-        - Example: 2100 mAh: Blue#1 - 2 flashes, Blue#2 - 1 flash, Blue#3 - 0 flashes
+---
 
-- Firmware version display:
+### 2. Firmware Version
+**Gesture:** Press trigger 5 times within 5 seconds.
 
-    - Blue#2 remains on as a version marker.
-    - Blue#1 flashes the major version.
-    - Blue#3 flashes the minor version.
-    - Ends with all LEDs off for one second, then normal charging breathing resumes.
-        - Example: v1.8: Blue#1 - 1 flash, Blue#2 - steady, Blue#3 - 8 flashes
-        - Trigger input is ignored during a display and until released afterward, preventing event retriggering.
+* **Display format:**
+  * **Blue #2:** Remains steady on as a version marker.
+  * **Blue #1:** Flashes major version.
+  * **Blue #3:** Flashes minor version.
+* **Completion:** Ends with all LEDs off for 1 second before normal charging breathing resumes.
+  * *Example (v1.8):* **Blue #1** = 1 flash | **Blue #2** = Steady | **Blue #3** = 8 flashes
+
 
 ## Error codes
 
