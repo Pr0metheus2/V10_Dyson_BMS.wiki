@@ -1,96 +1,97 @@
-**Note:  Unlocking the SAMD20 microcontroller for flashing involves removing the security protection, which erases the chip.**
-**There is (intentionally) no way to back up or restore the previous firmware, so it's a one-way journey!**
+> [!WARNING]
+> **Unlocking the SAMD20 microcontroller for flashing removes security protection, which completely erases the original chip.**
+> There is (intentionally) no way to back up or restore the stock firmware—this is a one-way process!
 
-# Identifying and preparing connection
+---
 
-## Option 1: Drilling pin holes without opening batery case 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1509.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1510.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1511.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1512.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1513.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1514.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1515.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1516.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1517.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1521.png)
+# Identifying and Preparing Connections
 
-## Option 2: Disassembling the battery case
-After dismantling the battery, identify the pinheader on the side of the circuit board.
+## Option 1: Drilling Pin Holes (Without Opening Case)
 
-The pins are as shown below: (Check the square pin for orientation)
+You can access the programming pins through drilled holes without disassembling the housing:
 
-![v10-pinouts-closeup](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/BMS_wiring.png)
+<details>
+<summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
 
-They are covered in a thin layer of lacquer, which can be removed with a small abrasive fibreglass pencil, or very carefully with some fine wet-and-dry sandpaper or similar.  Once this is done, you can connect wires to the pads - I found it easiest and most reliable to solder wires to them.
+<br>
 
-You may or may not need the 3v3 pin depending on your programmer - if you're using an Atmel-ICE programmer, you will need it for VSense (sense voltage).  If you're using a Raspberry Pi, you do not need to connect to it.
+| | |
+| :---: | :---: |
+| ![IMG_1509](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1509.png) | ![IMG_1510](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1510.png) |
+| ![IMG_1511](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1511.png) | ![IMG_1512](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1512.png) |
+| ![IMG_1513](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1513.png) | ![IMG_1514](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1514.png) |
+| ![IMG_1515](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1515.png) | ![IMG_1516](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1516.png) |
+| ![IMG_1517](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png) | ![IMG_1521](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png) |
 
-**Caution: Remember, these pins are 'live' all the time, as are the battery pack terminals - make sure nothing shorts (especially to the 18650 terminals) or you are likely to kill the microcontroller.**
+</details>
 
-# Flashing with a Raspberry Pi as the programmer
+---
 
-Updated version of the image (1.0.1 onwards) should now work with all models of Pi, including the Pi 4.
+## Option 2: Disassembling the Battery Case
 
-Download the Raspberry Pi Autoflash image from the project's [Releases section](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases), unzip it and write it to an SD card (or MicroSD card, depending on what Pi you are using) by using BalenaEtcher if you are using Windows. 
+After dismantling the battery, locate the pin header on the side of the circuit board (use the square pin to verify orientation):
 
-Make connections between the pack and the Pi's GPIO pins as follows:
+![BMS Wiring Pinout](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/BMS_wiring.png)
 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/RaspberryPi_wiring.png)   
+The pads are covered in a protective lacquer layer. Gently scrape it off using a fiberglass abrasive pencil or fine wet-and-dry sandpaper before soldering/connecting wires.
 
-Image from [IOsoft.blog](https://iosoft.blog)
+> [!CAUTION]
+> **Short Circuit Danger:** These pins (and 18650 terminals) are live at all times! Ensure no tools or stray wires short any pads, or you will destroy the microcontroller.
 
-**NB You should not connect 3.3v, just the four pins above**
+* **3.3V Pin:** Only required if your programmer needs VSense (e.g., Atmel-ICE). **Do not connect 3.3V if using a Raspberry Pi!**
 
-Insert the SD/MicroSD card into the Pi.
+---
 
-Wake up the battery pack by pushing the little black 'lever' on the top.
+# Flashing with a Raspberry Pi (Recommended)
 
-Power up the Pi.  If you have a monitor connected, it'll make it easier to see what is going on, especially if there is a problem, but it isn't _absolutely_ necessary.
+The Autoflash image supports all Raspberry Pi models (including Pi 4).
 
-Boot-up and programming takes several minutes - you'll know it's done because the pack will do a light sequence.  You can now disconnect the cables and power down the Pi.
+1. Download the Raspberry Pi Autoflash image from [Releases](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases).
+2. Unzip and flash the image onto an SD card using [BalenaEtcher](https://etcher.balena.io/).
+3. Connect the pack to the Pi's GPIO pins:
 
-# Flash with SWD capable programmer
+![Raspberry Pi Wiring](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/RaspberryPi_wiring.png)
 
-You need a working installation of Microchip Studio - you can obtain it for free from: [Microchip Studio](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio)- during installation, you need to select support for SAMD20 architecture, but not the others.
+4. Insert the card, wake the battery pack by pressing the black lever/button, and power up the Pi.
+5. Boot and programming take several minutes. Completion is indicated by an LED sequence on the pack.
 
-The microcontroller is locked, with the security bit set, so the first job is to unlock it (this will erase the existing firmware completely).   
+---
 
-Once you have the programmer connected and Microchip studio loaded, wake the pack from sleep by pressing the black trigger-button on the top.  Under Tools->Device Programming, select your programmer in the Tool pulldown, Device as ATSAMD20E15, Interface as SWD and click Apply. 
- 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE.png)
+# Flashing with an SWD Programmer (Microchip Studio)
 
-If you click Read, you'll see a dialog like this:
+1. Install [Microchip Studio](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio) (select **SAMD20 architecture** during installation).
+2. Connect programmer, open Microchip Studio, and wake the pack.
+3. Under **Tools $\rightarrow$ Device Programming**, set:
+   * **Tool:** *Your Programmer*
+   * **Device:** `ATSAMD20E15`
+   * **Interface:** `SWD` $\rightarrow$ Click **Apply**.
 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-error.png)
+![Device Programming Menu](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Atmel-ICE.png)
 
-This is because the Security bit is set.
+4. Clicking **Read** will throw a security warning because the chip is locked:
 
-To clear it (**which will ERASE the existing firmware**), go into the Memories tab, and click the ERASE NOW button:
+![Security Error](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Atmel-ICE-error.png)
 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-2.png)
+5. Go to the **Memories** tab and click **Erase now**:
 
-If you see "Erase device OK", this has been successful.
+![Erase Chip](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Atmel-ICE-2.png)
 
-Then, if you click the Read button next to the Device signature bar at the top, you'll see the following specs retrieved from the IC:
+6. Once erased, read the Device Signature to verify:
 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Atmel-ICE-3.png)
+![Device Specs](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Atmel-ICE-3.png)
 
-This means the chip is now unlocked, and ready for reprogramming!
+7. Compile and flash the project file by selecting **Debug $\rightarrow$ Start without debugging** (`Ctrl+Alt+F5`).
 
-Once this is done, you can compile and upload the firmware.   (I will produce tested and 'ready to go' binaries - probably around Aug 23)
+---
 
-For now, you'll have to build the project yourself.  Download the source code from the Git repository, and open the Project file using Microchip studio.
-Under the Debug menu, select Start without debugging (Ctrl+Alt+F5).  
+# Flashing with OpenOCD & WCH-LinkE
 
-This will compile the code, and then upload it to the battery pack.
-From now, you should be good to go.  
+> [!NOTE]
+> Flashing via OpenOCD with a `WCH-LinkE` adapter is **only possible after the chip has already been unlocked** via Raspberry Pi or Atmel-ICE (clone programmers cannot handle the internal RST pin reset sequence required for unlocking).
 
-# Flash with OpenOCD
+Flashing scripts are located in the `Documents` folder. [WCH-LinkE Programmer Available Here](https://www.aliexpress.com/item/1005004881582037.html).
 
-Flashing with OpenOCD and 'WCH-LinkE' programmer is possible only after the battery was already unlocked by RaspberryPi or by Atmel-ICE. Flashing script is in Documents folder. Programmer available [HERE](https://www.aliexpress.com/item/1005004881582037.html?aff_fcid=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=e931854f9e9949ed8fcbdd234163d871-1786374113671-03494-_DB4H8lx&terminal_id=6984eb4bfcb845f6bb439c57515ac40e&afSmartRedirect=y). This limitation is because because clone programmers do not handle properly internal RST PIN. For connecting this programmer with BMS, conect only SWDIO, SWCLK and GND.
+**Wiring:** Connect only **SWDIO**, **SWCLK**, and **GND**.
 
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/WCH-LinkE.png)
-![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/WCH-LinkE_pinout.png)
-
-
+![WCH Link Programmer](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/WCH-LinkE.png)
+![WCH Link Pinout](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/WCH-LinkE_pinout.png)
