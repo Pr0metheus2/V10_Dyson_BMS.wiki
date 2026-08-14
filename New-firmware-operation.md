@@ -29,6 +29,30 @@ Each red flash (if shown) indcates a 50mV difference between highest and lowest 
 
 Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. If charged is disconnected during charging or after charging done (within 1 min.), battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
 
+## Viewing Total battery capacity and Firmware version
+
+Trigger gestures for Learned total battery capacity & Firmware version available only during active charging:
+
+- ### Hold trigger for cca 5 seconds to display learned Total battery capacity
+- ### Press trigger 5 times within 5 seconds to display Firmware version.
+
+- Battery capacity display:
+
+    - Shows (total_pack_capacity / 10) as three zero-padded digits.
+    - Blue#1, Blue#2, Blue#3 represent thousands, hundreds, tens.
+    - Each digit uses 250 ms flashes with one-second pauses between sections.
+        - Example: 1850 mAh: Blue#1 - 1 flash, Blue#2 - 8 flashes, Blue#3 - 5 flashes
+        - Example: 2100 mAh: Blue#1 - 2 flashes, Blue#2 - 1 flash, Blue#3 - 0 flashes
+
+- Firmware version display:
+
+    - Blue#2 remains on as a version marker.
+    - Blue#1 flashes the major version.
+    - Blue#3 flashes the minor version.
+    - Ends with all LEDs off for one second, then normal charging breathing resumes.
+        - Example: v1.8: Blue#1 - 1 flash, Blue#2 - steady, Blue#3 - 8 flashes
+        - Trigger input is ignored during a display and until released afterward, preventing event retriggering.
+
 ## Error codes
 
 If there's an error while charging or discharging, an error code sequence will be displayed by the red LED.  You can work out the error by the number of red flashes:
