@@ -89,7 +89,7 @@ The Autoflash image supports all Raspberry Pi models (including Pi 4).
 > [!NOTE]
 > Flashing via OpenOCD with a `WCH-LinkE` adapter is **only possible after the chip has already been unlocked** via Raspberry Pi or Atmel-ICE (clone programmers cannot handle the internal RST pin reset sequence required for unlocking).
 
-Flashing scripts are located in the `Documents` folder. [WCH-LinkE Programmer Available Here](https://www.aliexpress.com/item/1005004881582037.html).
+Flashing scripts are located in the `Documents` folder. WCH-LinkE Programmer Available [Here](https://www.aliexpress.com/item/1005004881582037.html).
 
 **Wiring:** Connect only **SWDIO**, **SWCLK**, and **GND**.
 
