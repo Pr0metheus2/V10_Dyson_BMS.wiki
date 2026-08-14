@@ -10,7 +10,8 @@ After 60 seconds with no events (i.e. pressing the trigger or plugging in the ch
 
 When in operation, the pack displays the battery state of charge using the LEDs. It calculates this using the 'Coulomb counter' feature of the BMS IC.
 
-In order for the Coulomb counter to work properly, the battery needs to be calibrated through a full discharge-to-charge cycle. Please **do a full discharge/charge cycle after the initial firmware flash**. This applies to the first/initial unlock/flash only. When updating firmware in the future, this step is not required.
+> [!NOTE]
+> * In order for the Coulomb counter to work properly, the battery needs to be calibrated through a full discharge-to-charge cycle. Please **do a full discharge/charge cycle after the initial firmware flash**. This applies to the first/initial unlock/flash only. When updating firmware in the future, this step is not required.
 
 Each LED indicates ~1/3 of the remaining battery capacity. This reflects how much charge can leave the battery before a cell reaches the low-cutoff voltage and stops discharging.
 
