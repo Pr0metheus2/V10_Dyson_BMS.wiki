@@ -8,7 +8,9 @@
 
 ## Option 1: Drilling Pin Holes (Without Opening Case)
 
-You can access the programming pins through drilled holes without disassembling the housing *(click any image to view full resolution)*:
+You can access the programming pins through drilled holes without disassembling the housing *(click any image to view full resolution)*.
+
+Be careful and do not touch BMS with drillbit.
 
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
