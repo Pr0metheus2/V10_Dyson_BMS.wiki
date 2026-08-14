@@ -31,8 +31,8 @@ Once charging is terminated, the pack will display the full charge LED for 60 se
 
 ## Viewing Total Battery Capacity and Firmware Version
 
-* **Note 1:** Trigger input is ignored during display and until released, preventing retriggering.
-* **Note 2:** Trigger gestures for learned total battery capacity and firmware version are available only during active charging
+> **Note:** Trigger gestures are available **only during active charging**.
+> Trigger input is ignored while a gesture display is active and until released to prevent retriggering.
 
 ### 1. Learned Total Battery Capacity
 **Gesture:** Hold trigger for ~5 seconds.
