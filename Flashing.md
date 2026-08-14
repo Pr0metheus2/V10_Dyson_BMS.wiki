@@ -27,7 +27,7 @@ Be careful and do not touch BMS with drillbit!
 
 </details>
 
-> [!NOTE]
+> [!TIP]
 > During flashing, keep pressuse on probes with fingers to avoid loose connection.
 
 ---
