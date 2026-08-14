@@ -68,7 +68,7 @@ When the pack is charging, the segments illuminate in sequence to indicate the s
 
 ---
 
-## Error Codes
+## 🚨 Error Codes
 
 If an error occurs during charging or discharging, an error code sequence is indicated by the number of **red LED flashes**:
 
