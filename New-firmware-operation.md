@@ -21,7 +21,7 @@ The other error LEDs (filter not present/seated correctly, and obstruction) will
 
 * The pack will stop discharging and return to the Standby state if the trigger is released.
 * Once the battery is in a low voltage state (i.e. flat), it will not discharge further and must be recharged. 
-* If any cell reaches **2.5V**, the battery flashes **Blue #1** 5 times. This pattern repeats as long as the trigger remains pressed.
+* If any cell reaches **2.5V**, **Blue #1** perform 5 flashes. This pattern repeats as long as the trigger remains pressed.
 
 ---
 
