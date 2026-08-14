@@ -8,7 +8,7 @@
 
 ## Option 1: Drilling Pin Holes (Without Opening Case)
 
-You can access the programming pins through drilled holes without disassembling the housing:
+You can access the programming pins through drilled holes without disassembling the housing *(click any image to view full resolution)*:
 
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
@@ -17,11 +17,11 @@ You can access the programming pins through drilled holes without disassembling 
 
 | | |
 | :---: | :---: |
-| ![IMG_1509](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1509.png) | ![IMG_1510](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1510.png) |
-| ![IMG_1511](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1511.png) | ![IMG_1512](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1512.png) |
-| ![IMG_1513](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1513.png) | ![IMG_1514](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1514.png) |
-| ![IMG_1515](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1515.png) | ![IMG_1516](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1516.png) |
-| ![IMG_1517](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png) | ![IMG_1521](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png) |
+| [![IMG_1509](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1509.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1509.png) | [![IMG_1510](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1510.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1510.png) |
+| [![IMG_1511](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1511.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1511.png) | [![IMG_1512](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1512.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1512.png) |
+| [![IMG_1513](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1513.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1513.png) | [![IMG_1514](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1514.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1514.png) |
+| [![IMG_1515](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1515.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1515.png) | [![IMG_1516](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1516.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1516.png) |
+| [![IMG_1517](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png) | [![IMG_1521](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png) |
 
 </details>
 
