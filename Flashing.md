@@ -38,7 +38,7 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 > [!CAUTION]
 > **Short Circuit Danger:** These pins (and 18650 terminals) are live at all times! Ensure no tools or stray wires short any pads, or you will destroy the microcontroller.
 
-* **3.3V Pin:** Only required if your programmer needs VSense (e.g., Atmel-ICE). **Do not connect 3.3V if using a Raspberry Pi!**
+* **3.3V Pin:** Only required if your programmer needs VSense (e.g., Atmel-ICE). **Do not connect 3.3V if using a Raspberry Pi or WCH-LinkE!**
 
 ---
 
