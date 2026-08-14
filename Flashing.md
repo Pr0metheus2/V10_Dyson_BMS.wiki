@@ -3,6 +3,19 @@
 
 # Identifying and preparing connection
 
+## Option 1: Drilling pin holes without opening batery case 
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1509.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1510.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1511.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1512.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1513.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1514.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1515.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1516.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1517.png)
+![image](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/pinholes/IMG_1521.png)
+
+## Option 2: Dismantling the battery case
 After dismantling the battery, identify the pinheader on the side of the circuit board.
 
 The pins are as shown below: (Check the square pin for orientation)
