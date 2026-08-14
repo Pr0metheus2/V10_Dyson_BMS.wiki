@@ -1,33 +1,41 @@
-## Startup and sleep
+## Startup and Sleep
 
-When the pack wakes from sleep due to trigger pressed, it will show battery charge level. When wake up due to charger connected, it will show battery level and breathing charging light.
-After 60 seconds with no events (i.e. trigger, plugging in charger, the battery goes into sleep mode where it consumes a minimal standby current.
+When the pack wakes from sleep due to the trigger being pressed, it will show the battery charge level. When waking up due to a charger being connected, it will show the battery level and a breathing charging light.
+
+After 60 seconds with no events (i.e. pressing the trigger or plugging in the charger), the battery enters sleep mode where it consumes minimal standby current.
+
+---
 
 ## Operation
 
-When in operation, the pack will display the battery state of charge using the charge LEDs.  It does this by using the 'Coulomb counter' feature of the BMS IC.
+When in operation, the pack displays the battery state of charge using the LEDs. It calculates this using the 'Coulomb counter' feature of the BMS IC.
 
-In order for 'Coulomb counter' to work properly, battery needs to be calibrated from a full discharge to full charge cycle, so it can display state of charge accurately. Please, **do a full discharge/charge cycle after firmware flash**. This applies to the first/initial unlock/flash only. When upupdating firmware, this step is not required.
+In order for the Coulomb counter to work properly, the battery needs to be calibrated through a full discharge-to-charge cycle. Please **do a full discharge/charge cycle after the initial firmware flash**. This applies to the first/initial unlock/flash only. When updating firmware in the future, this step is not required.
 
-Each LED indicates a 1/3 of the battery capacity remaining - so, 1 led indicates ~1/3 of the battery capacity is remaining.  This is how much charge can leave the battery before a cell will reach the low-cutoff voltage, and the pack will then not discharge any further.
+Each LED indicates ~1/3 of the remaining battery capacity. This reflects how much charge can leave the battery before a cell reaches the low-cutoff voltage and stops discharging.
 
-The other error LEDs (filter not present/seated correctly, and obstruction) will illuminate as expected when the vacuum cleaner reports them over the UART link.  
+The other error LEDs (filter not present/seated correctly, and obstruction) will illuminate as expected when the vacuum cleaner reports them over the UART link.
 
 ### Voltages  
 
-The pack will stop discharging and go back to Standby state if trigger is released.
-Once the battery is in a low voltage state (ie flat) it will not discharge further, and will need to be recharged before it can be used again. In this case, if any cell reaches 2.5V, battery shows Blue #1 flashing 5 times. This pattern repeats while the trigger remains pressed.
+* The pack will stop discharging and return to the Standby state if the trigger is released.
+* Once the battery is in a low voltage state (i.e. flat), it will not discharge further and must be recharged. 
+* If any cell reaches **2.5V**, the battery flashes **Blue #1** 5 times. This pattern repeats as long as the trigger remains pressed.
+
+---
 
 ## Charging
 
-When the pack is charging, the segments will illuminate in sequence to indicate the state of charge (again, based on the coulomb counter BMS feature).  
+When the pack is charging, the segments illuminate in sequence to indicate the state of charge (based on the Coulomb counter feature).
 
-Once the highest cell in the pack hits 4.15V, the pack will pause charging for 30 seconds and then resume charging if the cell voltages have stabilised <4.15V.    After 10 pauses in total, charging will be terminated.  NB: Clearly, this means that if cells are significantly out of balance, pack capacity will be reduced.
+* **Overvoltage Protection:** Once the highest cell in the pack hits **4.15V**, the pack pauses charging for 30 seconds and resumes if cell voltages stabilize below 4.15V. After 10 pauses in total, charging is terminated. *(Note: If cells are significantly out of balance, usable pack capacity will be reduced).*
+* **Cell Balance Indicator:** If the charger is disconnected while charging is in progress, a series of brief **red flashes** indicates cell imbalance:
+  * **No red flashes:** Pack is well balanced (highest and lowest cell voltages are within 50mV of each other).
+  * **Red flashes:** Each flash indicates a **50mV difference** between the highest and lowest cells. *Note: A single red flash is normal and usually disappears once the battery fully charges.*
+* **Completion:** Once charging terminates, the full charge LED remains on for 60 seconds before entering sleep mode. Charging will not restart unless the charger is disconnected and reconnected.
+* **Welcome LED Animation:** Disconnecting the charger during or within 1 minute after charging triggers a brief welcome sequence (all LEDs flash rapidly in sequence).
 
-If the charger is disconnected while charging is in progress, a series of brief red flashes will show if the pack is out of balance.  If no red flashes show, the pack is well balanced, with highest and lowest cell voltage within 50mV of each other.
-Each red flash (if shown) indcates a 50mV difference between highest and lowest cell voltages. However, one red flash is still not a problem, if cells are healthy, it should dissapear after battery fully charged. 
-
-Once charging is terminated, the pack will display the full charge LED for 60 sec. and go to sleep mode. Charging will not restart again unless the charger is removed and reconnected. If charged is disconnected during charging or after charging done (within 1 min.), battery will display LED welcome message (all LEDs will flash briefly in fast sequence).
+---
 
 ## Viewing Total Battery Capacity and Firmware Version
 
@@ -58,22 +66,23 @@ Once charging is terminated, the pack will display the full charge LED for 60 se
 * **Completion:** Ends with all LEDs off for 1 second before normal charging breathing resumes.
   * *Example (v1.8):* **Blue #1** = 1 flash | **Blue #2** = Steady | **Blue #3** = 8 flashes
 
+---
 
-## Error codes
+## Error Codes
 
-If there's an error while charging or discharging, an error code sequence will be displayed by the red LED.  You can work out the error by the number of red flashes:
+If an error occurs during charging or discharging, an error code sequence is indicated by the number of **red LED flashes**:
 
-Number of red flashes and their meaning:
+| Flashes | Error Code | Description |
+| :---: | :--- | :--- |
+| **1** | `BMS_ERR_PACK_OVERTEMP` | Pack thermistor reading exceeded max temp (default 60°C). |
+| **2** | `BMS_ERR_PACK_UNDERTEMP` | Pack temperature is below -40°C (discharge) or 0°C (charge). |
+| **3** | `BMS_ERR_CELL_FAIL` | A cell voltage is below 2V. Charging/discharging disabled until replaced or manually charged. |
+| **4** | `BMS_ERR_SHORTCIRCUIT` | BMS detected a short circuit. |
+| **5** | `BMS_ERR_OVERCURRENT` | BMS detected an overcurrent fault. |
+| **6** | `BMS_ERR_UNDERVOLTAGE` | BMS detected an undervoltage state. |
+| **7** | `BMS_ERR_OVERVOLTAGE` | BMS detected an overvoltage state. |
+| **8** | `BMS_ERR_I2C_FAIL` | Unable to communicate with the BQ7693 IC (hardware error). |
 
-1. 	**BMS_ERR_PACK_OVERTEMP** Pack thermistor reading exceeded MAX_PACK_TEMPERATURE - default 60'C
-2.	**BMS_ERR_PACK_UNDERTEMP** Pack is below -40 if attempting discharge, or -0 if attempting charge.
-3.	**BMS_ERR_CELL_FAIL** A cell voltage is below 2V, so the pack will not attempt to charge or discharge, until it is replaced (or manually charged with a LiIon charger/PSU)
-4.	**BMS_ERR_SHORTCIRCUIT** BMS detected short circuit
-5.	**BMS_ERR_OVERCURRENT** BMS detected overcurrent fault
-6.	**BMS_ERR_UNDERVOLTAGE** BMS detected undervoltage state
-7.	**BMS_ERR_OVERVOLTAGE** BMS detected overvoltage state
-8.	**BMS_ERR_I2C_FAIL** Unable to talk to the BQ7693 IC - probably fatal hardware error.
-
-Releasing the trigger, or unplugging the charger, will clear the error.
-
-Note:  If you have an error of one cell being undervolt (you can tell which one by looking at the pack UART debug output), despite the cell voltage being fine, check its' fuse on the PCB - if they blow, the firmware will see the input as floating, and the cell having no voltage.  See [this issue](https://github.com/davidmpye/V10_Dyson_BMS/issues/20)
+> [!TIP]
+> * Releasing the trigger or unplugging the charger clears the active error.
+> * If you get an undervolt error on a single cell (visible via UART debug output) but the cell voltage checks out fine with a multimeter, inspect its **PCB fuse**. If blown, the firmware senses a floating input (0V). See [Issue #20](https://github.com/davidmpye/V10_Dyson_BMS/issues/20) for details.
