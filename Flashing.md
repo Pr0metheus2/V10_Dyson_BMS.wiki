@@ -27,6 +27,9 @@ Be careful and do not touch BMS with drillbit!
 
 </details>
 
+> [!NOTE]
+> During flashing, keep pressuse on probes with fingers to avoid loose connection.
+
 ---
 
 ## Option 2: Disassembling the Battery Case
