@@ -33,7 +33,7 @@ After dismantling the battery, locate the pin header on the side of the circuit 
 
 ![BMS Wiring Pinout](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/BMS_wiring.png)
 
-The pads are covered in a protective lacquer layer. Gently scrape it off using a fiberglass abrasive pencil or fine wet-and-dry sandpaper before soldering/connecting wires.
+The pads are covered in a protective lacquer layer (not all models). Gently scrape it off using a fiberglass abrasive pencil or fine wet-and-dry sandpaper before soldering/connecting wires.
 
 > [!CAUTION]
 > **Short Circuit Danger:** These pins (and 18650 terminals) are live at all times! Ensure no tools or stray wires short any pads, or you will destroy the microcontroller.
