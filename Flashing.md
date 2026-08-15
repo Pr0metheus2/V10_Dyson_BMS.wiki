@@ -18,6 +18,9 @@ You can access the programming pins through drilled holes without disassembling 
 
 > [!TIP]
 > During flashing, keep pressuse on probes with fingers to avoid loose connection.
+>
+> Remember to wake up the battery by briefly pressing the trigger before updating the firmware.
+
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
 
