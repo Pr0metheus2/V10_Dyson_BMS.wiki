@@ -17,7 +17,8 @@ In addition, the stock firmware requires serial communication with a Dyson vacuu
 * Replace worn-out battery cells
 * Repurpose the pack for custom electronics or devices
 
-> **Note:** You don't even have to open the battery case! Check out the [Flashing Guide](https://github.com/Pr0metheus2/V10_Dyson_BMS/wiki/Flashing) for details.
+> [!NOTE]
+> **You don't even have to open the battery case! Check out the [Flashing Guide](https://github.com/Pr0metheus2/V10_Dyson_BMS/wiki/Flashing) for details.
 
 ---
 
