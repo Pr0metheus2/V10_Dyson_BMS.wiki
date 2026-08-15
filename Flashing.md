@@ -10,6 +10,14 @@
 
 You can access the programming pins through drilled holes without disassembling the housing *(click any image to view full resolution)*.
 
+> [!NOTE]
+> **RST pin hole is needed when flashing by using RaspberryPi. WCH-LinkE does not need RST to be connected.
+
+> [!CAUTION]
+> **Be careful and do not touch BMS with drillbit!
+
+> [!TIP]
+> During flashing, keep pressuse on probes with fingers to avoid loose connection.
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
 
@@ -24,15 +32,6 @@ You can access the programming pins through drilled holes without disassembling 
 | [![IMG_1517](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1517.png) | [![IMG_1518](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1518.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1518.png) |
 | [![IMG_1521](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/pinholes/IMG_1521.png) |
 </details>
-
-> [!NOTE]
-> **RST pin hole is needed when flashing by using RaspberryPi. WCH-LinkE does not need RST to be connected.
-
-> [!CAUTION]
-> **Be careful and do not touch BMS with drillbit!
-
-> [!TIP]
-> During flashing, keep pressuse on probes with fingers to avoid loose connection.
 
 ---
 
