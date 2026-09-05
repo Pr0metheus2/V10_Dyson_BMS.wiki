@@ -21,6 +21,9 @@ You can access the programming pins through drilled holes without disassembling 
 >
 > Remember to wake up the battery by briefly pressing the trigger before updating the firmware.
 
+> [!WARNING]
+> DO NOT wake up battery while GND, SWDIO and SWCLK are connected with the flasher - battery will freeze. If that happens, don't worry. Just shorten RST and GND with 1 kOhm resistor for 1 second.
+
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
 
