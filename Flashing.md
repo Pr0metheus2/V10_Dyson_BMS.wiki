@@ -11,7 +11,7 @@
 You can access the programming pins through drilled holes without disassembling the housing *(click any image to view full resolution)*.
 
 > [!NOTE]
-> RST pin hole is needed when flashing by using RaspberryPi. WCH-LinkE does not need RST pin to be connected. However, this pin is needed when battery freezes, see warning below.
+> RST pin hole is needed when flashing by using RaspberryPi. WCH-LinkE does not need RST pin to be connected. However, this pin is needed when battery freezes (see Warning below).
 
 > [!CAUTION]
 > Be careful and do not touch BMS with drillbit!
@@ -22,7 +22,7 @@ You can access the programming pins through drilled holes without disassembling 
 > Remember to wake up the battery by briefly pressing the trigger before updating the firmware.
 
 > [!WARNING]
-> DO NOT wake up battery while GND, SWDIO and SWCLK are connected with the flasher - battery will freeze. If that happens, don't worry. Just shorten RST and GND with 1 kOhm resistor for 1 second.
+> DO NOT wake up battery while GND, SWDIO and SWCLK are connected with the flasher - battery will freeze and do not respond neither to trigger, nor the charger. If that happens, don't worry. Just shorten RST and GND with 1 kOhm resistor for 1 second.
 
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
