@@ -56,7 +56,7 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 ---
 
-# Flashing with SEGGER J-Link
+# Flashing with SEGGER J-Link (Recommended)
 
 Install [SEGGER J-Link Software and Documentation Pack](https://www.segger.com/downloads/jlink/). The supplied scripts expect `JLink.exe` at `C:\Program Files\SEGGER\JLink\JLink.exe`.
 
@@ -83,7 +83,7 @@ For an unlocked pack, wake it with the trigger and run `JLink_Flash_BMS.bat`. No
 
 ---
 
-# Flashing with a Raspberry Pi (Recommended)
+# Flashing with a Raspberry Pi
 
 The Autoflash image supports all Raspberry Pi models (including Pi 4).
 
