@@ -60,7 +60,7 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 Install [SEGGER J-Link Software](https://www.segger.com/downloads/jlink/). The supplied scripts expect `JLink.exe` at `C:\Program Files\SEGGER\JLink\JLink.exe`.
 
-The J-Link scripts are in `V10_BMS/documents/Flashing/JLink/`.
+The J-Link script `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/`. Copy this file to your local folder together with .elf firmware.
 
 **Wiring:** Connect `SWDIO`, `SWCLK`, and `GND`. Do not connect the J-Link 3.3 V output to the pack.
 
