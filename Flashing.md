@@ -1,6 +1,6 @@
 > [!WARNING]
 > **Unlocking the SAMD20 microcontroller for flashing removes security protection, which completely erases the original chip.**
-> There is (intentionally) no way to back up or restore the stock firmware—this is a one-way process!
+> There is (intentionally) no way to back up or restore the stock firmware—this is a one-way, irreversible process!
 
 ---
 
@@ -20,9 +20,6 @@ You can access the programming pins through drilled holes without disassembling 
 > During flashing, keep pressuse on probes with fingers to avoid loose connection.
 >
 > Remember to wake up the battery by briefly pressing the trigger before updating the firmware.
-
-> [!WARNING]
-> DO NOT wake up battery while GND, SWDIO and SWCLK are connected with the flasher - battery can freeze and will not respond neither to trigger, nor the charger. If that happens, don't worry. Connect RESET/RST to GND through a 330 Ω to 1 kΩ resistor for 1 sec.
 
 <details>
 <summary><b>📸 View Drilling Guide Photos (Click to Expand)</b></summary>
@@ -52,7 +49,7 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 > [!CAUTION]
 > **Short Circuit Danger:** These pins (and 18650 terminals) are live at all times! Ensure no tools or stray wires short any pads, or you will destroy the microcontroller.
 >
-> **3.3V Pin Warning:** Only required if your programmer needs VSense (e.g., Atmel-ICE). **Do not connect 3.3V if using a Raspberry Pi or WCH-LinkE!**
+> **3.3V Pin Warning:** Only required if your programmer needs VSense (e.g., Atmel-ICE). **Do not connect 3.3V if using a J-Link, Raspberry Pi or WCH-LinkE!**
 
 ---
 
@@ -60,27 +57,36 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 Install [SEGGER J-Link Software](https://www.segger.com/downloads/jlink/). The supplied scripts expect `JLink.exe` at `C:\Program Files\SEGGER\JLink\JLink.exe`.
 
-The J-Link script `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/`. Copy this file to your local folder together with .elf firmware.
+Buy J-Link OB ARM programmer (€3) [from HERE](https://www.aliexpress.com/item/1005005817249221.html?aff_fcid=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&terminal_id=42cda7cc412341faa885bda949888beb&afSmartRedirect=y/).
 
-**Wiring:** Connect `SWDIO`, `SWCLK`, and `GND`. Do not connect the J-Link 3.3 V output to the pack.
+<details>
+<summary><b>📸 View product pictures (Click to Expand)</b></summary>
+
+<br>
+
+| | |
+| :---: | :---: |
+| [![Segger_J-Link.png](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Segger_J-Link.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Segger_J-Link.png) | [![Segger_J-Link_sides.png](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Segger_J-Link_sides.png)](https://github.com/Pr0metheus2/V10_Dyson_BMS/raw/main/V10_BMS/documents/Segger_J-Link_sides.png) | 
+
+</details>
+
+---
+
+The J-Link script `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/`. Copy this file to your local folder together with `V10_BMS_*.elf` firmware.
+
+**Wiring:** Connect `SWDIO`, `SWCLK` and `GND`. Do not connect the J-Link `VCC` (3.3V) output to the pack.
 
 ## First flash of a factory-secured pack
 
 1. Wake the pack with the trigger.
 2. Run `JLink_Flash_BMS.bat`.
-3. J-Link displays **"Error: Cannot read register"** and  **Flashing FAILED**. BMS goes into halt state, but that's ok. Run `JLink_Flash_BMS.bat` again.
+3. J-Link displays **"Error: Cannot read register..."** and  **"Flashing FAILED"**. BMS goes into halt state, but that's fine. Run `JLink_Flash_BMS.bat` again.
 3. J-Link displays **"Secured Atmel SAMD device detected"** and warns that unsecuring performs a mass erase. Select **Yes**.
 4. J-Link erases the original locked firmware, clears the security bit, and flashes the newest `V10_BMS_*.elf` file.
 
-This is irreversible: the original Dyson firmware and all EEPROM-emulation data are erased.
-
 ## Later firmware updates
 
-For an unlocked pack, wake it with the trigger and run `JLink_Flash_BMS.bat`. No erase confirmation should be needed.
-
-`JLink_Unlock_BMS.bat` is available when the erase/unlock operation must be performed separately from flashing. It requires typing `ERASE` and approving J-Link's secured-device dialog. Run `JLink_Flash_BMS.bat` afterwards.
-
-`JLink_Lock_BMS.bat` is a development/test tool only. It sets the SAMD20 security bit so that lock/unlock behavior can be tested; normal users should not run it.
+For an already-unlocked pack, wake it with the trigger and run `JLink_Flash_BMS.bat`. No erase confirmation should be needed.
 
 ---
 
@@ -130,6 +136,9 @@ The Autoflash image supports all Raspberry Pi models (including Pi 4).
 
 > [!NOTE]
 > Flashing via OpenOCD with a `WCH-LinkE` adapter is **only possible after the chip has already been unlocked**. It cannot perform the initial erase/unlock with the tested WCH-LinkE setup.
+
+> [!WARNING]
+> DO NOT wake up battery while GND, SWDIO and SWCLK are connected with the flasher - battery can freeze and will not respond neither to trigger, nor the charger. If that happens, don't worry. Connect RESET/RST to GND through a 330 Ω to 1 kΩ resistor for 1 sec.
 
 Use `V10_BMS/documents/Flashing/OpenOCD/OpenOCD_Flash_BMS.bat`. It includes `openocd.exe`, its required scripts, and selects the newest `V10_BMS_*.elf` in that folder. WCH-LinkE programmer available [here](https://www.aliexpress.com/item/1005004881582037.html).
 
