@@ -83,6 +83,7 @@ The J-Link script `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/
 3. J-Link displays **"Error: Cannot read register..."** and  **"Flashing FAILED"**. BMS goes into halt state, but that's fine. Run `JLink_Flash_BMS.bat` again.
 3. J-Link displays **"Secured Atmel SAMD device detected"** and warns that unsecuring performs a mass erase. Select **Yes**.
 4. J-Link erases the original locked firmware, clears the security bit, and flashes the newest `V10_BMS_*.elf` file.
+Programming takes several seconds only. 
 
 ## Later firmware updates
 
