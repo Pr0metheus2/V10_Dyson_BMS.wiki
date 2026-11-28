@@ -55,9 +55,9 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 # Flashing with SEGGER J-Link (Recommended)
 
-Install [SEGGER J-Link Software](https://www.segger.com/downloads/jlink/) (tested on v9.66, however, the latest version should be OK). The supplied scripts expect `JLink.exe` at `C:\Program Files\SEGGER\JLink\JLink.exe`.
+**Install:** [SEGGER J-Link Software](https://www.segger.com/downloads/jlink/) (tested on v9.66, however, the latest version should be OK). The supplied scripts expect `JLink.exe` at `C:\Program Files\SEGGER\JLink\JLink.exe`.
 
-Buy J-Link OB ARM programmer (€3) [from HERE](https://www.aliexpress.com/item/1005005817249221.html?aff_fcid=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&terminal_id=42cda7cc412341faa885bda949888beb&afSmartRedirect=y/).
+**Buy:** J-Link OB ARM programmer (€3) [from HERE](https://www.aliexpress.com/item/1005005817249221.html?aff_fcid=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&tt=CPS_NORMAL&aff_fsk=_DB4H8lx&aff_platform=shareComponent-detail&sk=_DB4H8lx&aff_trace_key=376a0cb642c74959b9e170214a163f51-1786524135796-03965-_DB4H8lx&terminal_id=42cda7cc412341faa885bda949888beb&afSmartRedirect=y/).
 
 <details>
 <summary><b>📸 View product pictures (Click to Expand)</b></summary>
