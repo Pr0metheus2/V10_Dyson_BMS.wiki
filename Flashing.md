@@ -72,7 +72,7 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 ---
 
-The J-Link script `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/`. Copy this file to your local folder together with `V10_BMS_*.elf` firmware.
+The J-Link script for flashing `JLink_Flash_BMS.bat` is in `V10_BMS/documents/Flashing/JLink/`. Copy this file to your local folder together with `V10_BMS_*.elf` firmware.
 
 **Wiring:** Connect `SWDIO`, `SWCLK` and `GND`. Do not connect the J-Link `VCC` (3.3V) output to the pack.
 
