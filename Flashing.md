@@ -72,7 +72,8 @@ The pads are covered in a protective lacquer layer (not all models). Gently scra
 
 ---
 
-The J-Link script for flashing `JLink_Flash_BMS.bat` is in [V10_BMS/documents/Flashing/JLink/](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Flashing/JLink/JLink_Flash_BMS.bat). Download this file to your local folder together with `V10_BMS_*.elf` firmware from the [Release](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases) section.
+> [!NOTE]
+> The J-Link script for flashing `JLink_Flash_BMS.bat` is in [V10_BMS/documents/Flashing/JLink/](https://github.com/Pr0metheus2/V10_Dyson_BMS/blob/main/V10_BMS/documents/Flashing/JLink/JLink_Flash_BMS.bat). Download this file to your local folder together with `V10_BMS_2_*.elf` firmware from the [Release](https://github.com/Pr0metheus2/V10_Dyson_BMS/releases) section.
 
 **Wiring:** Connect `SWDIO`, `SWCLK` and `GND`. Do not connect the J-Link `VCC` (3.3V) output to the pack.
 
